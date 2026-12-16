@@ -2,11 +2,11 @@
 
 ## Before you start
 
-- Ubuntu 22.04 or newer (it was built on Ubuntu 22.04 and tested on Ubuntu 24.04), x86-64.
-- An NVIDIA RTX 20-, 30-, 40- or 50-series card with 10 GB of video memory or more, and a current driver.
+- Ubuntu 22.04 or newer, or Debian 12 or newer, x86-64. Tested on Ubuntu 24.04.
+- An NVIDIA card with 10 GB of video memory or more. Driver 570 or newer, or 576 or newer for an RTX 50-series card.
 - 32 GB of RAM, or 24 GB with a 12 GB or 16 GB card, or 16 GB with a 24 GB card.
-- About 60 GB of free disk. The model is 22 GB.
-- An invitation code. Request one at [tenvor.io/operators](https://tenvor.io/operators).
+- About 40 GB of free disk. The model is about 32 GB.
+- An invitation code. Request one at [app.tenvor.io](https://app.tenvor.io).
 
 ## Pick what to install
 
@@ -18,14 +18,14 @@
 Needs a graphical desktop session with working OpenGL/EGL drivers.
 
 ```sh
-sudo apt install ./tenvor-node_0.1.25-alpha.1_amd64.deb
+sudo apt install ./tenvor-node-linux-amd64.deb
 ```
 
 Then open "Tenvor Node" from your applications menu.
 
 On first start the app walks you through setup. **Settings > Runtime & GPU Setup** checks and repairs the container runtime and GPU access.
 
-On the Dashboard, type your invitation code into the **Invitation code** box and click **Enroll this node**. After the code is accepted the node fetches its GPU runtime and connects by itself. This can take up to 15 minutes on top of the model download.
+Type your invitation code into the code step. After the code is accepted the node fetches its GPU runtime and connects by itself. This can take up to 15 minutes on top of the model download.
 
 ## Worker as a service
 
@@ -60,7 +60,7 @@ The desktop app sets these up for you. A headless node needs them in place befor
 Install the worker under a fixed name:
 
 ```sh
-install -D -m 0755 tenvor-worker_0.1.25-alpha.1_linux-x64 \
+install -D -m 0755 tenvor-worker_1.0.1_linux-x64 \
   ~/.local/lib/tenvor/decompute-worker
 ```
 
@@ -135,7 +135,7 @@ You can run the desktop app beside a worker service. The app adopts the running 
 
 ## RTX 50-series cards
 
-RTX 50-series cards (5060 to 5090) use their own GPU image. On each start, a 50-series node first tries the standard image, then switches by itself, so start-up takes longer than on older cards. Serving on 50-series cards is new and not yet proven end to end.
+RTX 50-series cards (5060 to 5090) need NVIDIA driver 576 or newer.
 
 ## Your node identity
 
