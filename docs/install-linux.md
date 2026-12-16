@@ -3,7 +3,7 @@
 ## Before you start
 
 - Ubuntu 22.04 or newer, or Debian 12 or newer, x86-64. Tested on Ubuntu 24.04.
-- An NVIDIA card with 10 GB of video memory or more. Driver 570 or newer, or 576 or newer for an RTX 50-series card.
+- An NVIDIA card with 10 GB of video memory or more. Driver 570 or newer, or 580 or newer for an RTX 50-series card.
 - 32 GB of RAM, or 24 GB with a 12 GB or 16 GB card, or 16 GB with a 24 GB card.
 - About 40 GB of free disk. The model is about 32 GB.
 - An invitation code. Request one at [app.tenvor.io](https://app.tenvor.io).
@@ -135,7 +135,7 @@ You can run the desktop app beside a worker service. The app adopts the running 
 
 ## RTX 50-series cards
 
-RTX 50-series cards (5060 to 5090) need NVIDIA driver 576 or newer.
+RTX 50-series cards (5060 to 5090) need NVIDIA driver 580 or newer.
 
 ## Your node identity
 

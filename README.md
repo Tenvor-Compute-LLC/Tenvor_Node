@@ -8,6 +8,8 @@ Tenvor Node turns a PC with an NVIDIA graphics card into a worker for [Tenvor](h
   <img src="docs/images/node-serving.png" alt="Tenvor Node window while serving: status, graphics card load and tokens recorded" width="300">
 </p>
 
+<p align="center"><em>Screenshots show sample data.</em></p>
+
 > **Alpha, by invitation.** Installing doesn't make a PC a serving node: the network admits a node only after it enrolls with an invitation code. Payouts aren't open yet, and nothing here is a promise of earnings.
 
 ## How it works
@@ -34,7 +36,7 @@ Tenvor Node turns a PC with an NVIDIA graphics card into a worker for [Tenvor](h
 |---|---|
 | **Windows** | Windows 10 (21H2 or newer) or Windows 11, 64-bit, with virtualization turned on in the BIOS. Administrator approval once, for WSL2. |
 | **Linux** | Ubuntu 22.04 or newer, or Debian 12 or newer, x86-64, with a desktop session. |
-| **Graphics card** | NVIDIA, 10 GB of video memory or more. Driver 570 or newer; **576 or newer for RTX 50-series cards.** |
+| **Graphics card** | NVIDIA, 10 GB of video memory or more. Driver 570 or newer; **580 or newer for RTX 50-series cards.** |
 | **Memory (RAM)** | The more video memory the card has, the less RAM it needs: **32 GB** with a 10 GB card, **24 GB** with a 12 or 16 GB card, **16 GB** with a 24 GB card. Less RAM can still serve the small models on Linux. |
 | **Disk** | Linux: about 40 GB free. Windows: about 100 GB free on the system drive, because the model is downloaded and then copied into the node's Linux disk. |
 

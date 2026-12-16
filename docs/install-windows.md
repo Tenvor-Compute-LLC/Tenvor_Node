@@ -3,7 +3,7 @@
 ## Before you start
 
 - Windows 10 (21H2 or newer) or Windows 11, 64-bit, with virtualization turned on in the BIOS (Intel VT-x or AMD SVM).
-- An NVIDIA card with 10 GB of video memory or more. Driver 570 or newer, or 576 or newer for an RTX 50-series card.
+- An NVIDIA card with 10 GB of video memory or more. Driver 570 or newer, or 580 or newer for an RTX 50-series card.
 - 32 GB of RAM, or 24 GB with a 12 GB or 16 GB card, or 16 GB with a 24 GB card.
 - About 100 GB of free disk on the system drive. The model is about 32 GB.
 - An administrator password once, to turn on the Linux environment (WSL2). Windows may ask for a restart.
@@ -25,7 +25,7 @@ Instead, you can quit Tenvor Node, run `wsl --shutdown` in PowerShell, and open 
 
 ## RTX 50-series cards
 
-RTX 50-series cards (5060 to 5090) need NVIDIA driver 576 or newer. An RTX 5060 Ti 16 GB has passed a full run on Windows.
+RTX 50-series cards (5060 to 5090) need NVIDIA driver 580 or newer. An RTX 5060 Ti 16 GB has passed a full run on Windows.
 
 ## Remove it
 
