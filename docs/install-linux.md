@@ -60,7 +60,7 @@ The desktop app sets these up for you. A headless node needs them in place befor
 Install the worker under a fixed name:
 
 ```sh
-install -D -m 0755 tenvor-worker_1.0.2_linux-x64 \
+install -D -m 0755 tenvor-worker_1.1.0_linux-x64 \
   ~/.local/lib/tenvor/decompute-worker
 ```
 
